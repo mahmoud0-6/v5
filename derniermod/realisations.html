@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlaris – Toutes nos réalisations</title>
+  <meta name="description" content="Découvrez l'ensemble des projets de maintenance, réparation et installation d'équipements maritimes réalisés par Atlaris à Dakhla et sa région." />
+  <meta name="keywords" content="réalisations maritimes Dakhla, projets électronique marine, installation radar, maintenance sonar, Atlaris" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Atlaris – Toutes nos réalisations" />
+  <meta property="og:description" content="Découvrez tous les projets menés par notre équipe à Dakhla : radar, sonar, VHF, Starlink et plus encore." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://atlaris.com/realisations" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="./logo1.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="./images/background.png" fetchpriority="high" />
+  <link rel="stylesheet" href="fdfd.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="./logo1.svg" alt="Atlaris Logo" class="nav-logo-img" />
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#accueil" data-i18n="nav.accueil">Accueil</a></li>
+        <li><a href="a-propos.html" data-i18n="nav.apropos">À propos</a></li>
+        <li><a href="index.html#services" data-i18n="nav.services">Nos services</a></li>
+        <li><a href="index.html#equipements" data-i18n="nav.equipements">Équipements</a></li>
+        <li><a href="index.html#logiciels" data-i18n="nav.logiciels">Logiciels</a></li>
+        <li><a href="realisations.html" class="active" data-i18n="nav.realisations">Réalisations</a></li>
+        <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="index.html#contact" class="nav-cta">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span data-i18n="nav.cta">Nous contacter</span>
+        </a></li>
+      </ul>
+
+      <div class="lang-selector" id="langSelector">
+        <button class="lang-current" aria-label="Changer la langue">
+          <img class="lang-flag" src="./la-france.png" alt="FR" width="20" height="14">
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="lang-dropdown">
+          <button class="lang-option" data-lang="fr">
+            <img class="lang-flag" src="./la-france.png" alt="FR" width="20" height="14">
+            FR
+          </button>
+          <button class="lang-option" data-lang="en">
+            <img class="lang-flag" src="./royaume-uni.png" alt="EN" width="20" height="14">
+            EN
+          </button>
+          <button class="lang-option" data-lang="es">
+            <img class="lang-flag" src="./espagne.png" alt="ES" width="20" height="14">
+            ES
+          </button>
+        </div>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero" id="top">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="section-eyebrow" data-i18n="realpage.eyebrow">Portfolio</p>
+      <h1 data-i18n="realpage.title">Toutes nos Réalisations</h1>
+      <p data-i18n="realpage.subtitle">Découvrez l'ensemble des projets menés par notre équipe à Dakhla et sa région.</p>
+    </div>
+  </section>
+
+  <!-- ===== RÉALISATIONS GRID ===== -->
+  <section class="realisations" id="realisations">
+    <div class="container">
+      <div class="section-title">
+        <p class="section-eyebrow" data-i18n="realisations.eyebrow">Portfolio</p>
+        <h2 data-i18n="realisations.title">Nos Réalisations</h2>
+        <div class="underline"></div>
+      </div>
+      <div class="real-grid">
+
+        <!-- PHOTO 1: Starlink Maritime -->
+        <div class="real-card">
+          <div class="real-media" data-type="folder" data-current="0">
+            <div class="real-slideshow">
+              <img src="./Nos realisation/starlink maritime installation/1/1741698769025.png" class="real-slide active" alt="Starlink Maritime 1" />
+              <img src="./Nos realisation/starlink maritime installation/1/1741698740937.png" class="real-slide" alt="Starlink Maritime 2" />
+              <img src="./Nos realisation/starlink maritime installation/1/1741698791408.png" class="real-slide" alt="Starlink Maritime 3" />
+              <img src="./Nos realisation/starlink maritime installation/1/1741698783603.png" class="real-slide" alt="Starlink Maritime 4" />
+              <img src="./Nos realisation/starlink maritime installation/1/1741698786430.png" class="real-slide" alt="Starlink Maritime 5" />
+            </div>
+            <button class="real-slide-btn real-slide-prev" aria-label="Photo précédente">‹</button>
+            <button class="real-slide-btn real-slide-next" aria-label="Photo suivante">›</button>
+            <div class="real-slide-dots">
+              <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Satellite</span>
+            <h3>Installation Starlink Maritime</h3>
+            <div class="real-meta">
+              <span>📷 5 photos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PHOTO 2: Réparation KVH V7 -->
+        <div class="real-card">
+          <div class="real-media" data-type="folder" data-current="0">
+            <div class="real-slideshow">
+              <img src="./Nos realisation/Reparation KVH V7/pic1.png" class="real-slide active" alt="Réparation KVH V7 1" />
+              <img src="./Nos realisation/Reparation KVH V7/pic2.png" class="real-slide" alt="Réparation KVH V7 2" />
+              <img src="./Nos realisation/Reparation KVH V7/pic3.png" class="real-slide" alt="Réparation KVH V7 3" />
+            </div>
+            <button class="real-slide-btn real-slide-prev" aria-label="Photo précédente">‹</button>
+            <button class="real-slide-btn real-slide-next" aria-label="Photo suivante">›</button>
+            <div class="real-slide-dots">
+              <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Communication</span>
+            <h3>Réparation KVH V7</h3>
+            <div class="real-meta">
+              <span>📷 3 photos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PHOTO 3: Cabin restructuration -->
+        <div class="real-card">
+          <div class="real-media" data-type="folder" data-current="0">
+            <div class="real-slideshow">
+              <img src="./Nos realisation/Restructuring the cabin of a fishing vessel/pic1.jpg" class="real-slide active" alt="Cabin restructuration 1" />
+              <img src="./Nos realisation/Restructuring the cabin of a fishing vessel/pic2.jpg" class="real-slide" alt="Cabin restructuration 2" />
+              <img src="./Nos realisation/Restructuring the cabin of a fishing vessel/pic3.jpg" class="real-slide" alt="Cabin restructuration 3" />
+            </div>
+            <button class="real-slide-btn real-slide-prev" aria-label="Photo précédente">‹</button>
+            <button class="real-slide-btn real-slide-next" aria-label="Photo suivante">›</button>
+            <div class="real-slide-dots">
+              <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Installation</span>
+            <h3>Restructuration de la cabine d'un navire de pêche</h3>
+            <div class="real-meta">
+              <span>📷 3 photos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PHOTO 4: Réparation Radar Koden -->
+        <div class="real-card">
+          <div class="real-media" data-type="folder" data-current="0">
+            <div class="real-slideshow">
+              <img src="./Nos realisation/Reparation radar koden/1770514934264.png" class="real-slide active" alt="Réparation Radar Koden 1" />
+              <img src="./Nos realisation/Reparation radar koden/pic2.png" class="real-slide" alt="Réparation Radar Koden 2" />
+              <img src="./Nos realisation/Reparation radar koden/1770514932530.png" class="real-slide" alt="Réparation Radar Koden 3" />
+            </div>
+            <button class="real-slide-btn real-slide-prev" aria-label="Photo précédente">‹</button>
+            <button class="real-slide-btn real-slide-next" aria-label="Photo suivante">›</button>
+            <div class="real-slide-dots">
+              <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Radar</span>
+            <h3>Réparation Radar Koden</h3>
+            <div class="real-meta">
+              <span>📷 3 photos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PHOTO 5: Radar JRC JMR 5400 -->
+        <div class="real-card">
+          <div class="real-media" data-type="folder" data-current="0">
+            <div class="real-slideshow">
+              <img src="./Nos realisation/Radar JRC jmr 5400/pic1.png" class="real-slide active" alt="Radar JRC JMR 5400 1" />
+              <img src="./Nos realisation/Radar JRC jmr 5400/pic2.png" class="real-slide" alt="Radar JRC JMR 5400 2" />
+              <img src="./Nos realisation/Radar JRC jmr 5400/pic3.png" class="real-slide" alt="Radar JRC JMR 5400 3" />
+              <img src="./Nos realisation/Radar JRC jmr 5400/pic4.png" class="real-slide" alt="Radar JRC JMR 5400 4" />
+              <img src="./Nos realisation/Radar JRC jmr 5400/pic5.png" class="real-slide" alt="Radar JRC JMR 5400 5" />
+              <img src="./Nos realisation/Radar JRC jmr 5400/pic6.png" class="real-slide" alt="Radar JRC JMR 5400 6" />
+              <img src="./Nos realisation/Radar JRC jmr 5400/pic7.png" class="real-slide" alt="Radar JRC JMR 5400 7" />
+            </div>
+            <button class="real-slide-btn real-slide-prev" aria-label="Photo précédente">‹</button>
+            <button class="real-slide-btn real-slide-next" aria-label="Photo suivante">›</button>
+            <div class="real-slide-dots">
+              <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Radar</span>
+            <h3>Radar JRC JMR 5400</h3>
+            <div class="real-meta">
+              <span>📷 7 photos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 1: Furuno FCV-35S -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/Fruno fcv-35s sonar repair.mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Sonar</span>
+            <h3>Réparation Sonar Furuno FCV-35S</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 2: Furuno X-Band Radar -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/Fix trigger and rotation problem radar furuno x bond.mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Radar</span>
+            <h3>Réparation trigger et rotation Radar Furuno X-Band</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 3: Thuraya Satellite Phone -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/Maintenance téléphone satellite Thuraya.mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Communication</span>
+            <h3>Maintenance Téléphone Satellite Thuraya</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 4: Wismar TCS 780 -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/Successful maintenance and repair of Wismar TCS 780 Sonar System .mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Sonar</span>
+            <h3>Successful maintenance and repair of Wismar TCS 780 Sonar System</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 5: Mini sondeur GPS Garmin -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/Installation Mini sondor gps Garmin.mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">GPS</span>
+            <h3>Installation Mini sondeur GPS Garmin</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 6: Simrad SX90 -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/maintenance sonar simrad sx90.mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Sonar</span>
+            <h3>Maintenance Sonar Simrad SX90</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 7: Furuno DRS4D NXT Radar -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/Furuno Drs4d Nxt Radar Repair.mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Radar</span>
+            <h3>Réparation Radar Furuno DRS4D NXT</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 8: Kaijo KCS 61 Sonar -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/Maintenance sonar kaijo kcs 61.mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Sonar</span>
+            <h3>Maintenance Sonar Kaijo KCS 61</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO 9: Simrad PX MultiSensor -->
+        <div class="real-card">
+          <div class="real-media" data-type="video">
+            <video src="./Nos realisation/Maintenance Simrad PX MultiSensor.mp4" muted playsinline preload="metadata"></video>
+            <button class="real-video-play" aria-label="Play/Pause">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <button class="real-expand" aria-label="Agrandir">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </button>
+          </div>
+          <div class="real-body">
+            <span class="real-tag">Sonar</span>
+            <h3>Maintenance Simrad PX MultiSensor</h3>
+            <div class="real-meta">
+              <span>🎬 Vidéo</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-footer-card">
+          <img src="./logo1.svg" alt="Atlaris Logo" class="footer-logo-img" />
+        </a>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <div class="footer-icon">📞</div>
+          <div>
+            <div class="footer-label" data-i18n="contact.phone_label">Téléphone</div>
+            <div class="footer-value">+212 6 63 85 40 70</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-icon">✉️</div>
+          <div>
+            <div class="footer-label" data-i18n="contact.email_label">Email</div>
+            <div class="footer-value">abdelhadiaichi@gmail.com</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-icon">📍</div>
+          <div>
+            <div class="footer-label" data-i18n="contact.address_label">Adresse</div>
+            <div class="footer-value">RUE ALMINAA, Dakhla 73000</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy" data-i18n="footer.copyright">© 2026 Atlaris. Tous droits réservés.</div>
+        <div class="footer-anchor">⚓</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MEDIA MODAL ===== -->
+  <div class="real-modal" id="realModal">
+    <button class="real-modal-close" id="realModalClose" aria-label="Fermer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="real-modal-content" id="realModalContent"></div>
+  </div>
+
+  <script src="fd.js" defer></script>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+</body>
+</html>
